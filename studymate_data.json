@@ -1,0 +1,78 @@
+{
+  "courses": [
+    "Computer Programming",
+    "Database Management",
+    "Mathematics",
+    "prompt engineering"
+  ],
+  "tasks": [],
+  "quiz_results": [
+    {
+      "course": "Database Management",
+      "topic": "sql",
+      "score": 60
+    },
+    {
+      "course": "Database Management",
+      "topic": "sql",
+      "score": 60
+    }
+  ],
+  "plan": {
+    "goal": "sql",
+    "days": 3,
+    "hours": 3,
+    "items": [
+      {
+        "day": 1,
+        "course": "Database Management",
+        "task": "Review SQL JOINs",
+        "minutes": 60,
+        "reason": "Priority open task targeting weak topic SQL (score 60)"
+      },
+      {
+        "day": 1,
+        "course": "Database Management",
+        "task": "Practice basic SQL SELECT and WHERE queries",
+        "minutes": 60,
+        "reason": "Focus on foundational weak topic SQL"
+      },
+      {
+        "day": 1,
+        "course": "Computer Programming",
+        "task": "Complete Python exercises",
+        "minutes": 45,
+        "reason": "Addressing open task in Computer Programming"
+      },
+      {
+        "day": 2,
+        "course": "Database Management",
+        "task": "Practice SQL GROUP BY and HAVING clauses",
+        "minutes": 75,
+        "reason": "Deepening knowledge in weak topic SQL"
+      },
+      {
+        "day": 2,
+        "course": "prompt engineering",
+        "task": "Practice prompts for SQL query generation",
+        "minutes": 60,
+        "reason": "Leveraging prompt engineering to support SQL learning goal"
+      },
+      {
+        "day": 3,
+        "course": "Database Management",
+        "task": "Build and query a practice SQL database schema",
+        "minutes": 90,
+        "reason": "Comprehensive review and application of weak topic SQL"
+      },
+      {
+        "day": 3,
+        "course": "Mathematics",
+        "task": "Review relational algebra set theory basics",
+        "minutes": 60,
+        "reason": "Mathematical background for relational database queries"
+      }
+    ],
+    "signature": "[[\"Computer Programming\", \"Database Management\", \"Mathematics\", \"prompt engineering\"], [{\"course\": \"Computer Programming\", \"done\": false, \"name\": \"Complete Python exercises\"}, {\"course\": \"Database Management\", \"done\": false, \"name\": \"Review SQL JOINs\"}, {\"course\": \"Mathematics\", \"done\": true, \"name\": \"Study derivatives\"}, {\"course\": \"Database Management\", \"done\": false, \"name\": \"Practice basic SQL SELECT and WHERE queries\"}, {\"course\": \"Database Management\", \"done\": false, \"name\": \"Practice SQL GROUP BY and HAVING clauses\"}, {\"course\": \"prompt engineering\", \"done\": false, \"name\": \"Practice prompts for SQL query generation\"}, {\"course\": \"Database Management\", \"done\": false, \"name\": \"Build and query a practice SQL database schema\"}, {\"course\": \"Mathematics\", \"done\": false, \"name\": \"Review relational algebra set theory basics\"}], [{\"course\": \"Database Management\", \"score\": 60, \"topic\": \"sql\"}, {\"course\": \"Database Management\", \"score\": 60, \"topic\": \"sql\"}]]"
+  }
+}
